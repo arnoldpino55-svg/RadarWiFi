@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_radar" android:icon="@drawable/ic_radar" android:title="Radar" />
+    <item android:id="@+id/nav_channels" android:icon="@drawable/ic_channels" android:title="Canales" />
+    <item android:id="@+id/nav_internet" android:icon="@drawable/ic_internet" android:title="Internet" />
+    <item android:id="@+id/nav_plan" android:icon="@drawable/ic_plan" android:title="Plan S20 FE" />
+</menu>
