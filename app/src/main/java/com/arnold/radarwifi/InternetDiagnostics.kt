@@ -180,12 +180,7 @@ object InternetDiagnostics {
             if (target.path != null) {
                 val tHttp0 = System.nanoTime()
                 val out = sslSocket.outputStream
-                val req = "HEAD ${target.path} HTTP/1.1
-Host: ${target.host}
-User-Agent: RadarWiFi/1.0
-Connection: close
-
-"
+                val req = "HEAD ${target.path} HTTP/1.1\r\nHost: ${target.host}\r\nUser-Agent: RadarWiFi/1.0\r\nConnection: close\r\n\r\n"
                 out.write(req.toByteArray(Charsets.US_ASCII))
                 out.flush()
                 val reader = BufferedReader(InputStreamReader(sslSocket.inputStream, Charsets.US_ASCII))

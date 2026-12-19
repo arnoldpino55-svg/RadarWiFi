@@ -72,7 +72,7 @@ object WifiMath {
 
     fun cleanSsid(raw: String?): String {
         if (raw.isNullOrBlank()) return "(Red oculta)"
-        val trimmed = raw.trim().removeSurrounding(""")
+        val trimmed = raw.trim().removeSurrounding("\"")
         if (trimmed.isBlank() || trimmed.equals("<unknown ssid>", ignoreCase = true)) {
             return "<unknown ssid>"
         }
